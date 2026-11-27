@@ -17,6 +17,8 @@ It launches, opens files, and saves them.
 
 That's the kind of result worth celebrating.
 
+![Krita 5.3.4.2 running as a Core26 snap, with a test drawing open](/images/krita-core26-running.png)
+
 ## The Bigger Goal
 
 The goal behind `generate-snap-applications` has never been simply to produce another way to package KDE applications.
